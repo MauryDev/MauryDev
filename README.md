@@ -6,7 +6,7 @@
 
 - 🎓 Estudante de **Redes de Computadores** no [IFBA - S.A.J](https://www.ifba.edu.br/)
 - 🌱 Atualmente aprendendo: **Técnicas de roteamento relacionado a MLPS e TE**
-- 🎯 Foco em desenvolvimento de software e sistemas embarcados
+- 🎯 Foco em desenvolvimento de software, redes de computadores e engenharia reversa em jogos 
 - 📍 Santo Antônio de Jesus, Bahia, Brasil
 
 ## 🔥 Tecnologias & Ferramentas
