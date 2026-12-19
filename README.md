@@ -4,10 +4,10 @@
 
 ## 🧑‍💻 Sobre mim
 
-- 🎓 Estudante de **[Seu Curso]** no [IFBA - S.A.J](https://www.ifba.edu.br/)
-- 🌱 Atualmente aprendendo: **[tecnologia/skill atual]**
+- 🎓 Estudante de **Redes de Computadores** no [IFBA - S.A.J](https://www.ifba.edu.br/)
+- 🌱 Atualmente aprendendo: **Técnicas de roteamento relacionado a MLPS e TE**
 - 🎯 Foco em desenvolvimento de software e sistemas embarcados
-- 📍 Salvador, Bahia, Brasil
+- 📍 Santo Antônio de Jesus, Bahia, Brasil
 
 ## 🔥 Tecnologias & Ferramentas
 
@@ -26,8 +26,8 @@
 
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
-| [**Projeto 1**](https://github.com/MauryDev/repo1) | Breve descrição do que faz | C++, Poco |
-| [**Projeto 2**](https://github.com/MauryDev/repo2) | Breve descrição do que faz | C#, .NET |
+| [**KoGaMa Tools Native**]([https://github.com/MauryDev/repo1](https://github.com/MauryDev/KoGaMaTools.Native)) | Ferramenta plugin para KoGaMa de forma nativa e rápida | C++, ImGui |
+| [**Projeto 2**](https://github.com/MauryDev/RegamaTools) | Plugin para regama| C++, .NET |
 
 ## 📊 Estatísticas do GitHub
 
@@ -38,6 +38,5 @@
 
 ## 📬 Contato
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seuemail@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/seuperfil)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maurygta2@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MauryDev)
